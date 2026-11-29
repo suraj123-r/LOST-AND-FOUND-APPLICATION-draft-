@@ -1,0 +1,24 @@
+# Secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Local data (database and uploaded photos contain private user data)
+instance/*.db
+instance/*.sqlite
+app/uploads/*
+!app/uploads/.gitkeep
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.zip
+node_modules/
